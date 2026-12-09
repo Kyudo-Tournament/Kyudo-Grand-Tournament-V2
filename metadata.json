@@ -1,0 +1,6 @@
+{
+  "name": "Kyūdō Grand Tournament",
+  "description": "Traditional Japanese archery tournament & dojo practice game featuring authentic Tokuten league scoring, Tekichū knockout brackets, shrinking Izume sudden-death targets, and 60fps bow-draw physics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

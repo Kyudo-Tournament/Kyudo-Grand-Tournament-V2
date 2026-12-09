@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Kyūdō Grand Tournament</string>
+    <string name="subtitle_japanese">弓道大選手権 — Way of the Bow</string>
+    <string name="btn_continue_tournament">Continue Tournament</string>
+    <string name="btn_new_season">New Tournament Season</string>
+    <string name="btn_dojo_practice">Dojo Practice</string>
+    <string name="btn_rules_scoring">Rules &amp; Scoring Guide</string>
+    <string name="btn_check_updates">Check for Updates</string>
+    <string name="label_archer_name">Your Archer Name</string>
+    <string name="thumb_pad_prompt">HOLD &amp; DRAG TO DRAW</string>
+    <string name="thumb_pad_focus">ZANSHIN FOCUS — RELEASE!</string>
+    <string name="thumb_pad_tremor">OVERDRAWN — HAND TREMOR!</string>
+    <string name="btn_step_to_line">Step to the Line</string>
+    <string name="izume_shrunk_banner">Izume — Target Shrunk to 24 cm</string>
+    <string name="btn_simulate_remaining">Simulate Remaining Bracket</string>
+</resources>
